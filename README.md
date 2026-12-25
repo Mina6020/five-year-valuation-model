@@ -1,5 +1,14 @@
 # Five year valuation model
 
+## Visual analysis
+
+![Scenario analysis](scenario-chart.svg)
+
+Revenue index 100. Five-year cash flow and terminal value under the assumptions in valuation.py.
+
+[Calculation code](valuation.py)
+
+
 A Python model for a five year cash flow proxy and terminal value. Revenue starts at 100 index units. The scenarios vary growth, cash margin, discount rate and terminal growth.
 
 ## Run
