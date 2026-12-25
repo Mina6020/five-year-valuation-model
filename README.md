@@ -19,3 +19,13 @@ The terminal value is sensitive to the spread between discount and growth rates.
 
 ## Source
 [Shopify FY2025 results](https://www.shopify.com/news/shopify-q4-2025-financial-results).
+
+## Research interpretation
+
+**Working view.** Terminal assumptions can dominate a five-year cash-flow valuation, so a scenario range needs a driver bridge.
+
+**Evidence and calculation.** With 17% margin, 12% growth and 2.5% terminal growth fixed, changing the discount rate from 12% to 10% raises the index from 268.4 to 344.0; 14% lowers it to 219.3.
+
+**Counterargument.** Constant margins and growth omit reinvestment and dilution. The index is not a share price.
+
+**Decision and monitoring.** Rebuild cash flows and the equity bridge before comparing any result with a market price.
